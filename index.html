@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCOS Log — Private PCOS / PMOS diary for iPhone</title>
+<meta name="description" content="PCOS Log is a private, on-device diary for cycles, symptoms, labs, medications and visit prep. No account, no cloud, no ads, no subscription.">
+<style>
+  :root {
+    --bg: #faf8fc;
+    --card: #ffffff;
+    --text: #211a2b;
+    --muted: #625a6e;
+    --accent: #6b469c;
+    --accent-soft: #f1eaf9;
+    --border: #e7e0ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16121c;
+      --card: #1f1a27;
+      --text: #ece7f3;
+      --muted: #b0a7bd;
+      --accent: #c4a6f0;
+      --accent-soft: #2a2236;
+      --border: #332b40;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+  header.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 36px; }
+  .brand { font-weight: 700; font-size: 18px; letter-spacing: -0.01em; color: var(--text); text-decoration: none; }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 15px; }
+  nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+  h1 { font-size: 32px; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 10px; }
+  .lead { font-size: 18px; color: var(--muted); margin: 0 0 26px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; margin: 18px 0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 8px; }
+  .btn { display: inline-block; padding: 11px 18px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 15px; }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.secondary { background: var(--accent-soft); color: var(--accent); }
+  @media (prefers-color-scheme: dark) { .btn.primary { color: #1b1226; } }
+  ul.checks { list-style: none; padding: 0; margin: 10px 0 0; }
+  ul.checks li { padding: 6px 0 6px 26px; position: relative; }
+  ul.checks li::before { content: "✓"; position: absolute; left: 0; top: 6px; color: var(--accent); font-weight: 700; }
+  h2 { font-size: 20px; letter-spacing: -0.01em; margin: 34px 0 10px; }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html">PCOS Log</a>
+    <nav>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>A private PCOS / PMOS diary for your iPhone.</h1>
+    <p class="lead">Cycles, symptoms, labs, medications, self-trials and visit prep — all in one calm place. Your records stay on your device.</p>
+
+    <div class="card">
+      <strong>Private by design</strong>
+      <ul class="checks">
+        <li>No account and no cloud sync</li>
+        <li>No ads, no tracking, no analytics</li>
+        <li>No subscription</li>
+        <li>Works fully offline</li>
+        <li>Export your data as JSON or CSV at any time</li>
+      </ul>
+    </div>
+
+    <div class="actions">
+      <a class="btn primary" href="support.html">Get support</a>
+      <a class="btn secondary" href="privacy.html">Read the privacy policy</a>
+    </div>
+
+    <h2>About PCOS Log</h2>
+    <p>PCOS Log is a personal record-keeping tool for people living with PCOS / PMOS. It helps you log what is happening day to day — bleeding and spotting, symptoms, weight, sleep, labs, medications and side effects — and turns your own entries into a clear, visit-ready PDF for your clinician.</p>
+    <p>It describes what you recorded. It does not predict a 28-day cycle, score your body, or tell you what to do.</p>
+
+    <p class="muted">PCOS Log is a personal record-keeping tool. It does not diagnose, treat, cure or prevent any condition and does not replace advice from a qualified clinician. If you have severe or worrying symptoms, contact a healthcare professional or emergency services.</p>
+  </main>
+
+  <footer>
+    © 2026 PCOS Log · <a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a>
+  </footer>
+</div>
+</body>
+</html>
